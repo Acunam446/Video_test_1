@@ -5,10 +5,12 @@
 <title>page1_video</title>
 <style>
 	@font-face {
-		font-family: BadComic;
-		src: url("BadComic-regular.ttf");
-	}
-    } body {
+		font-family: yellowbanana;
+		src: url("Yellow Banana.otf");
+	} @font-face {
+		font-family: badcomic;
+		src: url("badcomic-regular.ttf")
+	} body {
         background: whitesmoke;
     } #page {
         width: 1024px;
@@ -25,12 +27,12 @@
 	} #banner {
 		width: 1024px;
 	}  h1 {
-		font: 48pt/1.6em BadComic;
+		font: 48pt/1.6em yellowbanana;
 		text-align: center;
 		margin: 54px 0 0 0;
 		text-shadow: 2px 3px 6px darkgray;
 	} p {
-		font: 15pt/1.4em BadComic;
+		font: 15pt/1.4em badcomic;
 		width: 824px;
 		margin: 24px auto;
 		padding-bottom: 175px;
@@ -47,15 +49,39 @@
 		margin: 36px auto;
 		border: 1px solid black;
 		box-shadow: 2px 3px 6px gray;
-	} 
+	} ul {
+		width: 800px;
+		height: 50px;
+		margin: 36px auto;
+		display: grid;
+		grid-template: auto/repeat(4,auto);
+	} li {
+			list-style: none;
+			font: 12pt/3em badcomic;
+			text-align: center;
+			background: #66ccff;
+			border-radius: 12px;
+			margin: 3px;
+		} a {
+			text-decoration: none;
+			color: black;
+		} a li:hover {
+			background: #ccffff;
+		}
 </style>
 </head>
 
 <body>
 	<div id="page">
 		<img id="banner" src="rebeccasugar.jpeg"/>
+		<ul>
+			<a href="../Homepage.html"><li>Home</li></a>
+			<a href="../animation_page/animation_index.html"><li>Animation</li></a>
+			<a href="../tables_pages/tables.html"><li>Progress Chart</li></a>
+			<a href="../form_site/forms_index.html"><li>Contact Info</li></a>
+		</ul>
 		<h1>The Love of Art</h1>
-		<p><img class="float-left" src="maissaacuna.jpg"/> Art is loved by many people who don’t know it. Fine arts are visual and performing art forms created primarily for their aesthetic, intellectual, or conceptual value rather than for practical utility. Visual Arts is the traditional media like painting, drawing, sculpture, printmaking, and photography. Performing Arts being the disciplines such as music, dance, theater, and opera. Modern and Digital Media can be expanded into video art, digital imaging, performance art, and interactive installations. (Banner illstallations by Rebecca Sugar and small photo is drawn by M.E. Acuna.)</p>
+		<p><img class="float-left" src="maissaacuna.jpg"/> Art is loved by many people who don’t know it. Fine arts are visual and performing art forms created primarily for their aesthetic, intellectual, or conceptual value rather than for practical utility. Visual Arts is the traditional media like painting, drawing, sculpture, printmaking, and photography. Performing Arts being the disciplines such as music, dance, theater, and opera. Modern and Digital Media can be expanded into video art, digital imaging, performance art, and interactive installations.</p>
 	<video controls> 
 		<source src="grc_video.mov"
 			poster="thumbnail.png" /> 
